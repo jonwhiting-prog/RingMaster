@@ -1,0 +1,24 @@
+{
+	"title": "Meadow Skies 1",
+	"theme": ["#8fd3ff", "#e8f7ff"],
+	"intro": "The Sky Lanterns have gone dark, {name}. Let's start in Meadow Skies. Drag your finger to fly!",
+	"outro": "Lovely flying, {name}! Meadow Skies is glowing again.",
+	"sparkles_per_gap": 3,
+	"finish_after": 600,
+	"gates": [
+		{"x": 900,  "hoops": [{"type": "fire", "y": 300}]},
+		{"x": 1420, "hoops": [{"type": "water", "y": 380}]},
+		{"x": 1940, "hoops": [{"type": "wind", "y": 260}]},
+		{"x": 2460, "hoops": [{"type": "standard", "y": 330}]},
+
+		{"x": 2980, "hoops": [{"type": "fire", "y": 170}, {"type": "water", "y": 430}]},
+		{"x": 3500, "hoops": [{"type": "wind", "y": 140}, {"type": "water", "y": 360}]},
+		{"x": 4020, "hoops": [{"type": "wind", "y": 430}, {"type": "standard", "y": 170}]},
+		{"x": 4540, "hoops": [{"type": "fire", "y": 240}, {"type": "standard", "y": 460}]},
+
+		{"x": 5060, "hoops": [{"type": "water", "y": 140}, {"type": "fire", "y": 360}]},
+		{"x": 5580, "hoops": [{"type": "water", "y": 460}, {"type": "standard", "y": 240}]},
+		{"x": 6100, "hoops": [{"type": "fire", "y": 170}, {"type": "wind", "y": 430, "amp": 35}]},
+		{"x": 6620, "hoops": [{"type": "standard", "y": 300, "amp": 35}, {"type": "water", "y": 520}]}
+	]
+}
